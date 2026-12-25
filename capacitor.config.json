@@ -1,0 +1,8 @@
+{
+  "appId": "id.vocalbook.app",
+  "appName": "Vocal Book",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
